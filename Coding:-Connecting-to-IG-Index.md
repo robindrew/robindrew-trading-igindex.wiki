@@ -9,4 +9,10 @@ IgCredentials credentials = new IgCredentials(apiKey, username, password);
 // Next create the session
 IgEnvironment environment = IgEnvironment.DEMO;
 IgSession session = new IgSession(credentials, environment);
+
+// The REST service provides access to the IG Index REST API
+IIgRestService rest = new IgRestService(session);
+
+// The trading platform is an implementation of the ITradingPlatform from the core API
+IgTradingPlatform platform = new IgTradingPlatform(rest);
 ```
