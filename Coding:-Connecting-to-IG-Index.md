@@ -1,4 +1,5 @@
 
+```java
     // First create the credentials
     String apiKey = ...
     String username = ...
@@ -8,3 +9,4 @@
     // Next create the session
     IgEnvironment environment = IgEnvironment.DEMO;
     IgSession session = new IgSession(credentials, environment);
+```
