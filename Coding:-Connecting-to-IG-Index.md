@@ -18,4 +18,7 @@ IgTradingPlatform platform = new IgTradingPlatform(rest);
 
 // The streaming service provides access to the IG Index Streaming API
 IStreamingService streaming = platform.getStreamingService();
+
+// Before you execute any commands on the REST or Streaming services, you must login!
+rest.login();
 ```
