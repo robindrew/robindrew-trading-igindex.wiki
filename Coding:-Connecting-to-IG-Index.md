@@ -15,4 +15,7 @@ IIgRestService rest = new IgRestService(session);
 
 // The trading platform is an implementation of the ITradingPlatform from the core API
 IgTradingPlatform platform = new IgTradingPlatform(rest);
+
+// The streaming service provides access to the IG Index Streaming API
+IStreamingService streaming = platform.getStreamingService();
 ```
